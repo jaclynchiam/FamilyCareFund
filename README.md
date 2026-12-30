@@ -114,6 +114,20 @@ FamilyCareFund/
 Data is stored as JSON files under `src/main/resources/data/` (`users.json`, `households.json`,
 `extras.json`, `faqs.json`), created automatically the first time each is written to.
 
+### Default Admin Login
+
+The application automatically creates a built-in administrator account on the first launch.
+
+| Field | Credentials |
+|---|---|
+| Account Type | Administrator |
+| Username | `admin` |
+| Password | `1234` |
+
+To access the Admin Dashboard, log in using these credentials. Household users must register their own accounts through the **Register** option on the Login screen.
+
+---
+
 ## Running Tests
 
 ```
